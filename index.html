@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#14233b" />
+    <title>Sun Slashe — First Game</title>
+    <script type="module" crossorigin src="/sunslashplay/assets/index-CzR2KCeo.js"></script>
+    <link rel="stylesheet" crossorigin href="/sunslashplay/assets/index-IyB4zSOF.css">
+  </head>
+  <body>
+    <main class="page">
+      <header class="intro">
+        <p class="eyebrow">MISSION 01</p>
+        <h1>Sun Slashe</h1>
+        <p>Use arrow keys or A/D to move</p>
+      </header>
+      <section class="game-frame" aria-label="Game">
+          <div id="game" style="background: red;">
+            <section id="player-name-slot" class="player-name-slot" aria-label="Nom du joueur">
+              <form id="player-name-form" class="player-name-form">
+                <input
+                  id="player-name-input"
+                  type="text"
+                  maxlength="18"
+                  autocomplete="off"
+                  placeholder="Ton nom"
+                  aria-label="Choisis ton nom une seule fois"
+                  required
+                >
+                <button type="submit" aria-label="Valider le nom">OK</button>
+              </form>
+              <p id="player-name-status" class="player-name-status" role="status" aria-live="polite" hidden></p>
+            </section>
+            <section id="friends-panel" class="friends-panel" hidden>
+              <div class="friends-card" role="dialog" aria-modal="true" aria-labelledby="friends-title">
+                <button id="friends-close" class="friends-close" type="button" aria-label="Fermer">×</button>
+                <h2 id="friends-title">MES AMIS</h2>
+                <form id="friends-form">
+                  <label for="friend-name">Nom du joueur</label>
+                  <div class="friends-form-row">
+                    <input id="friend-name" type="text" maxlength="24" autocomplete="off" required>
+                    <button type="submit">AJOUTER</button>
+                  </div>
+                </form>
+                <p class="friends-note">Sans serveur, l’autre joueur doit accepter ou refuser la demande sur ce navigateur.</p>
+                <p id="friends-status" class="friends-status" aria-live="polite"></p>
+                <h3 class="friends-subheading">DEMANDES À ACCEPTER</h3>
+                <ul id="friend-requests-list" class="friends-list"></ul>
+                <h3 class="friends-subheading">MES AMIS</h3>
+                <ul id="friends-list" class="friends-list"></ul>
+              </div>
+            </section>
+          </div>
+      </section>
+      <p class="controls"><kbd>←</kbd> <kbd>→</kbd> ou <kbd>A</kbd> <kbd>D</kbd> bouger · <kbd>S</kbd> attaquer · <kbd>E</kbd> pouvoir</p>
+      <p class="hint">Try changing the movement speed in <code>src/main.js</code>.</p>
+    </main>
+  </body>
+</html>
