@@ -1,19 +1,19 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#14233b" />
     <title>Sun Slashe — First Game</title>
-    <script type="module" crossorigin src="/sunslashplay/assets/index-CybenDaC.js"></script>
-    <link rel="stylesheet" crossorigin href="/sunslashplay/assets/index-DLqgfNhI.css">
+    <script type="module" crossorigin src="/sunslashplay/assets/index-BeL130SL.js"></script>
+    <link rel="stylesheet" crossorigin href="/sunslashplay/assets/index-B8AxQf6U.css">
   </head>
   <body>
     <main class="page">
       <header class="intro">
         <p class="eyebrow">MISSION 01</p>
         <h1>Sun Slashe</h1>
-        <p>Utilise les flèches ou A/D, ou les boutons tactiles dans le jeu</p>
+        <p>Utilise les flèches ou A/D, ou le joystick et les boutons tactiles</p>
       </header>
       <section class="game-frame" aria-label="Game">
           <div id="game" style="background: red;">
@@ -51,10 +51,12 @@
                 <ul id="friends-list" class="friends-list"></ul>
               </div>
             </section>
+            <button id="fullscreen-button" class="fullscreen-button" type="button" aria-pressed="false">PLEIN ÉCRAN</button>
+            <p id="fullscreen-status" class="fullscreen-status" role="status" aria-live="polite" hidden></p>
           </div>
       </section>
       <button id="music-button" class="music-button" type="button" aria-pressed="true">MUSIQUE : OUI</button>
-      <p class="controls"><kbd>←</kbd> <kbd>→</kbd> ou <kbd>A</kbd> <kbd>D</kbd> bouger · <kbd>S</kbd> attaquer · <kbd>E</kbd> pouvoir</p>
+      <p class="controls"><kbd>←</kbd> <kbd>→</kbd> ou <kbd>A</kbd> <kbd>D</kbd> bouger · <kbd>Espace</kbd> sauter · <kbd>S</kbd> attaquer · <kbd>E</kbd> pouvoir</p>
       <p class="hint">Try changing the movement speed in <code>src/game/scenes/MeadowScene.ts</code>.</p>
     </main>
   </body>
